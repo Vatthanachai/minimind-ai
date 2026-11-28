@@ -192,62 +192,62 @@ def grpo_train_epoch(epoch, loader, iters, rollout_engine, ref_model, reward_mod
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="MiniMind GRPO (Group Relative Policy Optimization)")
-    parser.add_argument("--save_dir", type=str, default="../out", help="模型保存目录")
-    parser.add_argument('--save_weight', default='grpo', type=str, help="保存权重的前缀名")
-    parser.add_argument("--epochs", type=int, default=1, help="训练轮数")
+    parser.add_argument("--save_dir", type=str, default="../out", help="ไดเรกทอรีบันทึกโมเดล")
+    parser.add_argument('--save_weight', default='grpo', type=str, help="คำนำหน้าชื่อน้ำหนักที่บันทึก")
+    parser.add_argument("--epochs", type=int, default=1, help="จำนวน epoch")
     parser.add_argument("--batch_size", type=int, default=2, help="batch size")
-    parser.add_argument("--learning_rate", type=float, default=3e-7, help="初始学习率")
-    parser.add_argument("--device", type=str, default="cuda:0" if torch.cuda.is_available() else "cpu", help="训练设备")
-    parser.add_argument("--dtype", type=str, default="bfloat16", help="混合精度类型")
-    parser.add_argument("--num_workers", type=int, default=0 if os.name == 'nt' else 8, help="数据加载线程数")
-    parser.add_argument("--accumulation_steps", type=int, default=1, help="梯度累积步数")
-    parser.add_argument("--grad_clip", type=float, default=1.0, help="梯度裁剪阈值")
-    parser.add_argument("--log_interval", type=int, default=1, help="日志打印间隔")
-    parser.add_argument("--save_interval", type=int, default=10, help="模型保存间隔")
-    parser.add_argument('--hidden_size', default=768, type=int, help="隐藏层维度")
-    parser.add_argument('--num_hidden_layers', default=8, type=int, help="隐藏层数量")
-    parser.add_argument('--use_moe', default=0, type=int, choices=[0, 1], help="是否使用MoE架构（0=否，1=是）")
-    parser.add_argument('--max_seq_len', default=768, type=int, help="Prompt最大长度")
-    parser.add_argument("--max_gen_len", type=int, default=1024, help="生成的最大长度")
-    parser.add_argument("--data_path", type=str, default="../dataset/rlaif.jsonl", help="RLAIF数据路径")
-    parser.add_argument("--num_generations", type=int, default=6, help="每个prompt生成的样本数")
-    parser.add_argument("--beta", type=float, default=0.1, help="KL惩罚系数")
-    parser.add_argument("--loss_type", type=str, default="cispo", choices=["grpo", "cispo"], help="loss类型")
-    parser.add_argument("--epsilon", type=float, default=0.2, help="GRPO的PPO clip epsilon")
-    parser.add_argument("--epsilon_high", type=float, default=5.0, help="epsilon上界")
-    parser.add_argument('--from_weight', default='full_sft', type=str, help="基于哪个权重训练")
-    parser.add_argument("--reward_model_path", type=str, default="../../internlm2-1_8b-reward", help="Reward模型路径")
-    parser.add_argument('--from_resume', default=0, type=int, choices=[0, 1], help="是否自动检测&续训（0=否，1=是）")
-    parser.add_argument("--use_wandb", action="store_true", help="是否使用wandb")
-    parser.add_argument("--wandb_project", type=str, default="MiniMind-GRPO", help="wandb项目名")
-    parser.add_argument("--use_compile", default=0, type=int, choices=[0, 1], help="是否使用torch.compile加速（0=否，1=是）")
-    parser.add_argument("--debug_mode", action="store_true", help="是否打印训练调试采样")
-    parser.add_argument("--debug_interval", type=int, default=20, help="debug模式下每隔多少step打印一次采样")
-    parser.add_argument("--thinking_ratio", type=float, default=0.9, help="按概率开启thinking（0.0~1.0）")
-    parser.add_argument("--rollout_engine", type=str, default="torch", choices=["torch", "sglang"], help="rollout引擎类型")
-    parser.add_argument("--sglang_base_url", type=str, default="http://localhost:8998", help="SGLang服务器URL")
-    parser.add_argument("--sglang_model_path", type=str, default="../model", help="SGLang tokenizer路径")
-    parser.add_argument("--sglang_shared_path", type=str, default="./sglang_ckpt_grpo", help="SGLang共享存储路径")
+    parser.add_argument("--learning_rate", type=float, default=3e-7, help="อัตราการเรียนรู้เริ่มต้น")
+    parser.add_argument("--device", type=str, default="cuda:0" if torch.cuda.is_available() else "cpu", help="อุปกรณ์ที่ใช้ฝึก")
+    parser.add_argument("--dtype", type=str, default="bfloat16", help="ประเภท mixed precision")
+    parser.add_argument("--num_workers", type=int, default=0 if os.name == 'nt' else 8, help="จำนวนเธรดโหลดข้อมูล")
+    parser.add_argument("--accumulation_steps", type=int, default=1, help="จำนวนขั้นสะสม gradient")
+    parser.add_argument("--grad_clip", type=float, default=1.0, help="เกณฑ์ gradient clipping")
+    parser.add_argument("--log_interval", type=int, default=1, help="ช่วงห่างการพิมพ์ log")
+    parser.add_argument("--save_interval", type=int, default=10, help="ช่วงห่างการบันทึกโมเดล")
+    parser.add_argument('--hidden_size', default=768, type=int, help="มิติของ hidden layer")
+    parser.add_argument('--num_hidden_layers', default=8, type=int, help="จำนวน hidden layer")
+    parser.add_argument('--use_moe', default=0, type=int, choices=[0, 1], help="ใช้สถาปัตยกรรม MoE หรือไม่ (0=ไม่, 1=ใช่)")
+    parser.add_argument('--max_seq_len', default=768, type=int, help="ความยาวสูงสุดของ prompt")
+    parser.add_argument("--max_gen_len", type=int, default=1024, help="ความยาวสูงสุดที่สร้าง")
+    parser.add_argument("--data_path", type=str, default="../dataset/rlaif.jsonl", help="พาธข้อมูล RLAIF")
+    parser.add_argument("--num_generations", type=int, default=6, help="จำนวนตัวอย่างที่สร้างต่อ prompt")
+    parser.add_argument("--beta", type=float, default=0.1, help="สัมประสิทธิ์บทลงโทษ KL")
+    parser.add_argument("--loss_type", type=str, default="cispo", choices=["grpo", "cispo"], help="ประเภท loss")
+    parser.add_argument("--epsilon", type=float, default=0.2, help="PPO clip epsilon ของ GRPO")
+    parser.add_argument("--epsilon_high", type=float, default=5.0, help="ขอบบนของ epsilon")
+    parser.add_argument('--from_weight', default='full_sft', type=str, help="ฝึกต่อจากน้ำหนักใด")
+    parser.add_argument("--reward_model_path", type=str, default="../../internlm2-1_8b-reward", help="พาธโมเดล Reward")
+    parser.add_argument('--from_resume', default=0, type=int, choices=[0, 1], help="ตรวจหาและฝึกต่ออัตโนมัติหรือไม่ (0=ไม่, 1=ใช่)")
+    parser.add_argument("--use_wandb", action="store_true", help="ใช้ wandb หรือไม่")
+    parser.add_argument("--wandb_project", type=str, default="MiniMind-GRPO", help="ชื่อโปรเจกต์ wandb")
+    parser.add_argument("--use_compile", default=0, type=int, choices=[0, 1], help="ใช้ torch.compile เร่งความเร็วหรือไม่ (0=ไม่, 1=ใช่)")
+    parser.add_argument("--debug_mode", action="store_true", help="พิมพ์ตัวอย่างดีบักระหว่างฝึกหรือไม่")
+    parser.add_argument("--debug_interval", type=int, default=20, help="ในโหมด debug พิมพ์ตัวอย่างที่สุ่มทุกกี่ step")
+    parser.add_argument("--thinking_ratio", type=float, default=0.9, help="เปิด thinking ตามความน่าจะเป็น (0.0~1.0)")
+    parser.add_argument("--rollout_engine", type=str, default="torch", choices=["torch", "sglang"], help="ประเภทเอนจิน rollout")
+    parser.add_argument("--sglang_base_url", type=str, default="http://localhost:8998", help="URL ของเซิร์ฟเวอร์ SGLang")
+    parser.add_argument("--sglang_model_path", type=str, default="../model", help="พาธ tokenizer ของ SGLang")
+    parser.add_argument("--sglang_shared_path", type=str, default="./sglang_ckpt_grpo", help="พาธพื้นที่เก็บข้อมูลร่วมของ SGLang")
     args = parser.parse_args()
 
-    # ========== 1. 初始化环境和随机种子 ==========
+    # ========== 1. เริ่มต้นสภาพแวดล้อมและ random seed ==========
     local_rank = init_distributed_mode()
     if dist.is_initialized(): args.device = f"cuda:{local_rank}"
     setup_seed(42 + (dist.get_rank() if dist.is_initialized() else 0))
     
-    # ========== 2. 配置目录、模型参数、检查ckp ==========
+    # ========== 2. ตั้งค่าไดเรกทอรี พารามิเตอร์โมเดล และตรวจ ckp ==========
     os.makedirs(args.save_dir, exist_ok=True)
     lm_config = MiniMindConfig(hidden_size=args.hidden_size, num_hidden_layers=args.num_hidden_layers,
                                max_seq_len=args.max_seq_len + args.max_gen_len, use_moe=bool(args.use_moe))
     ckp_data = lm_checkpoint(lm_config, weight=args.save_weight, save_dir='../checkpoints') if args.from_resume==1 else None
     
-    # ========== 3. 设置混合精度 ==========
+    # ========== 3. ตั้งค่า mixed precision ==========
     device_type = "cuda" if torch.device(args.device).type == "cuda" else "cpu"
     args.dtype = resolve_dtype(args.dtype, args.device)
     dtype = torch.bfloat16 if args.dtype == "bfloat16" else torch.float16
     autocast_ctx = nullcontext() if device_type == "cpu" else torch.cuda.amp.autocast(dtype=dtype)
     
-    # ========== 4. 配wandb ==========
+    # ========== 4. ตั้งค่า wandb ==========
     wandb = None
     if args.use_wandb and is_main_process():
         import swanlab as wandb
@@ -256,16 +256,16 @@ if __name__ == "__main__":
         wandb_run_name = f"MiniMind-GRPO-Epoch-{args.epochs}-BS-{args.batch_size}-LR-{args.learning_rate}"
         wandb.init(project=args.wandb_project, name=wandb_run_name, id=wandb_id, resume=resume)
     
-    # ========== 5. 初始化模型和数据 ==========
+    # ========== 5. เริ่มต้นโมเดลและข้อมูล ==========
     base_weight = args.from_weight
-    # Policy模型
+    # โมเดล Policy
     model, tokenizer = init_model(lm_config, base_weight, device=args.device)
-    # Reference模型
+    # โมเดล Reference
     ref_model, _ = init_model(lm_config, base_weight, device=args.device)
     ref_model = ref_model.eval().requires_grad_(False)
-    # Reward模型
+    # โมเดล Reward
     reward_model = LMForRewardModel(args.reward_model_path, device=args.device, dtype=torch.float16)
-    # Rollout引擎（可插拔替换，只负责 policy 推理）
+    # เอนจิน Rollout (ถอดเปลี่ยนได้ รับผิดชอบเฉพาะการอนุมานของ policy)
     rollout_engine = create_rollout_engine(
         engine_type=args.rollout_engine,
         policy_model=model,
@@ -276,7 +276,7 @@ if __name__ == "__main__":
         sglang_model_path=args.sglang_model_path,
         sglang_shared_path=args.sglang_shared_path,
     )
-    # 数据和优化器
+    # ข้อมูลและ optimizer
     train_ds = RLAIFDataset(args.data_path, tokenizer, max_length=lm_config.max_seq_len, thinking_ratio=args.thinking_ratio)
     train_sampler = DistributedSampler(train_ds) if dist.is_initialized() else None
     optimizer = optim.AdamW(model.parameters(), lr=args.learning_rate)
@@ -285,7 +285,7 @@ if __name__ == "__main__":
     total_optimizer_steps = math.ceil(iters / args.accumulation_steps) * args.epochs
     scheduler = CosineAnnealingLR(optimizer, T_max=total_optimizer_steps, eta_min=args.learning_rate / 10)
     
-    # ========== 6. 从ckp恢复状态 ==========
+    # ========== 6. กู้คืนสถานะจาก ckp ==========
     start_epoch, start_step = 0, 0
     if ckp_data:
         model.load_state_dict(ckp_data['model'])
@@ -294,16 +294,16 @@ if __name__ == "__main__":
         start_epoch = ckp_data['epoch']
         start_step = ckp_data.get('step', 0)
     
-    # ========== 7. 编译和分布式包装 ==========
+    # ========== 7. คอมไพล์และห่อสำหรับการทำงานแบบกระจาย ==========
     if args.use_compile == 1:
         model = torch.compile(model)
         Logger('torch.compile enabled')
     if dist.is_initialized():
-        # 同 train_ppo：RoPE buffer 各 rank 一致，每步广播纯属浪费
+        # เหมือน train_ppo: RoPE buffer เหมือนกันทุก rank การ broadcast ทุกขั้นจึงสิ้นเปลืองเปล่า ๆ
         model = DistributedDataParallel(model, device_ids=[local_rank], broadcast_buffers=False)
     rollout_engine.update_policy(model)
     
-    # ========== 8. 开始训练 ==========
+    # ========== 8. เริ่มการฝึก ==========
     for epoch in range(start_epoch, args.epochs):
         train_sampler and train_sampler.set_epoch(epoch)
         setup_seed(42 + epoch); indices = torch.randperm(len(train_ds)).tolist()
@@ -311,12 +311,12 @@ if __name__ == "__main__":
         batch_sampler = SkipBatchSampler(train_sampler or indices, args.batch_size, skip)
         loader = DataLoader(train_ds, batch_sampler=batch_sampler, num_workers=args.num_workers, pin_memory=True)
         if skip > 0: 
-            Logger(f'Epoch [{epoch + 1}/{args.epochs}]: 跳过前{start_step}个step，从step {start_step + 1}开始')
+            Logger(f'Epoch [{epoch + 1}/{args.epochs}]: ข้าม {start_step} step แรก เริ่มที่ step {start_step + 1}')
             grpo_train_epoch(epoch, loader, len(loader) + skip, rollout_engine, ref_model, reward_model, start_step, wandb, use_sglang = (args.rollout_engine == "sglang"))
         else:
             grpo_train_epoch(epoch, loader, len(loader), rollout_engine, ref_model, reward_model, 0, wandb, use_sglang = (args.rollout_engine == "sglang"))
     
-    # ========== 9. 清理分布进程 ==========
+    # ========== 9. เก็บกวาดโปรเซสแบบกระจาย ==========
     if dist.is_initialized():
         dist.barrier()
         dist.destroy_process_group()

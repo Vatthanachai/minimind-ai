@@ -1,5 +1,5 @@
 # MiniMind Datasets
 
-将所有下载的数据集文件放置到当前目录.
+นำไฟล์ชุดข้อมูลที่ดาวน์โหลดทั้งหมดมาวางไว้ในไดเรกทอรีนี้
 
 Place the downloaded dataset file in the current directory.
