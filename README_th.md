@@ -6,11 +6,11 @@
 
 <div align="center">
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=jingyaogong/minimind)
-[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/jingyaogong/minimind/stargazers)
-[![GitHub Code License](https://img.shields.io/github/license/jingyaogong/minimind)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/jingyaogong/minimind/commits/master)
-[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/jingyaogong/minimind/pulls)
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=Vatthanachai/minimind-ai)
+[![GitHub Repo stars](https://img.shields.io/github/stars/Vatthanachai/minimind-ai?style=social)](https://github.com/Vatthanachai/minimind-ai/stargazers)
+[![GitHub Code License](https://img.shields.io/github/license/Vatthanachai/minimind-ai)](LICENSE)
+[![GitHub last commit](https://img.shields.io/github/last-commit/Vatthanachai/minimind-ai)](https://github.com/Vatthanachai/minimind-ai/commits/main)
+[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/Vatthanachai/minimind-ai/pulls)
 [![Collection](https://img.shields.io/badge/🤗-MiniMind%20%20Collection-blue)](https://huggingface.co/collections/jingyaogong/minimind-66caf8d999f5c7fa64f399e5)
 
 </div>
@@ -185,7 +185,7 @@ MiniMind เปิดซอร์สเต็มรูปแบบภายใ�
 <summary> <b>2025-04-26</b> </summary>
 
 - อัปเดตครั้งสำคัญ
-- หากต้องการความเข้ากันได้ สามารถเข้าดู[🔗เนื้อหาของรีโพเก่า🔗](https://github.com/jingyaogong/minimind/tree/7da201a944a90ed49daef8a0265c959288dff83a)
+- หากต้องการความเข้ากันได้ สามารถเข้าดู[🔗เนื้อหาของรีโพเก่า🔗](https://github.com/Vatthanachai/minimind-ai/tree/7da201a944a90ed49daef8a0265c959288dff83a)
 - เปลี่ยนชื่อพารามิเตอร์ของโมเดล MiniMind ทั้งหมด ให้สอดคล้องกับโมเดลในไลบรารี Transformers (ตั้งชื่อเป็นมาตรฐานเดียวกัน)
 - ปรับโครงสร้างวิธี generate ใหม่ โดยสืบทอดจากคลาส GenerationMixin
 - 🔥 รองรับระบบนิเวศภายนอกยอดนิยม เช่น llama.cpp, vllm, ollama
@@ -208,7 +208,7 @@ MiniMind เปิดซอร์สเต็มรูปแบบภายใ�
 **2025-02-09**
 - อัปเดตครั้งใหญ่ที่สุดนับตั้งแต่เผยแพร่ Release minimind2 Series
 - ปรับโครงสร้างโค้ดใหม่เกือบทั้งหมด ใช้โครงสร้างแบบรวมที่กระชับและชัดเจนขึ้น
-  หากต้องการความเข้ากันได้กับโค้ดเก่า สามารถเข้าดู[🔗เนื้อหาของรีโพเก่า🔗](https://github.com/jingyaogong/minimind/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb)
+  หากต้องการความเข้ากันได้กับโค้ดเก่า สามารถเข้าดู[🔗เนื้อหาของรีโพเก่า🔗](https://github.com/Vatthanachai/minimind-ai/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb)
 - ตัดขั้นตอนการเตรียมข้อมูลล่วงหน้าออก รวมรูปแบบชุดข้อมูลให้เป็นแบบเดียว เปลี่ยนเป็นรูปแบบ `jsonl` เพื่อขจัดปัญหาความสับสนในการดาวน์โหลดชุดข้อมูล
 - ผลลัพธ์ของตระกูล minimind2 ดีขึ้นอย่างเห็นได้ชัดเมื่อเทียบกับ MiniMind-V1
 - ปัญหาเล็ก ๆ: {การเขียน kv-cache เป็นมาตรฐานมากขึ้น, คำนึงถึง loss สำหรับสมดุลภาระของ MoE ฯลฯ}
@@ -263,8 +263,8 @@ MiniMind เปิดซอร์สเต็มรูปแบบภายใ�
 
 ```bash
 # โคลนรีโพ และติดตั้ง dependencies
-git clone --depth 1 https://github.com/jingyaogong/minimind
-cd minimind && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple
+git clone --depth 1 https://github.com/Vatthanachai/minimind-ai
+cd minimind-ai && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple
 ```
 
 ## Ⅰ 🚀 การอนุมานโมเดล
@@ -1939,10 +1939,10 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
 > เอกสารนี้ค่อนข้างยาว อาจมีข้อบกพร่องบ้าง ยินดีรับฟังความคิดเห็นผ่าน Issues หรือส่ง PR มาร่วมปรับปรุงโปรเจกต์<br/>
 > การสนับสนุนและข้อเสนอแนะของคุณ คือแรงผลักดันสำคัญให้โปรเจกต์นี้พัฒนาต่อไป!
 
-## 🤝[ผู้ร่วมพัฒนา](https://github.com/jingyaogong/minimind/graphs/contributors)
+## 🤝[ผู้ร่วมพัฒนา](https://github.com/Vatthanachai/minimind-ai/graphs/contributors)
 
-<a href="https://github.com/jingyaogong/minimind/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=jingyaogong/minimind" />
+<a href="https://github.com/Vatthanachai/minimind-ai/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Vatthanachai/minimind-ai" />
 </a>
 
 ## 😊ขอบคุณ
@@ -1981,15 +1981,15 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
 ## 🫶ผู้สนับสนุน
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=jingyaogong&repo=minimind&theme=dark"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=jingyaogong&repo=minimind"/>
-  <img alt="Fork poster" src="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=jingyaogong&repo=minimind&theme=dark"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=Vatthanachai&repo=minimind-ai&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=Vatthanachai&repo=minimind-ai"/>
+  <img alt="Fork poster" src="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=Vatthanachai&repo=minimind-ai&theme=dark"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jingyaogong/minimind&type=date&theme=dark&legend=top-left&sealed_token=DK6jy_uvw2AHIK0S4VZLf6snWIQ06jGzz3QiwVmXBGDvickcQgJGSdazdGxjRQZuj8Hr3GfS_REB9ohoK8NWVsmukeOQiT4soChw3_19yyPVwvWzBp66yMYWlvOYy9sv60cMSntByiUTcyp4MrRiMm1JD1MSC8NJ-Z9qhR9uJGl2AU7w-OGlyKQzN7Xa"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jingyaogong/minimind&type=date&legend=top-left&sealed_token=DK6jy_uvw2AHIK0S4VZLf6snWIQ06jGzz3QiwVmXBGDvickcQgJGSdazdGxjRQZuj8Hr3GfS_REB9ohoK8NWVsmukeOQiT4soChw3_19yyPVwvWzBp66yMYWlvOYy9sv60cMSntByiUTcyp4MrRiMm1JD1MSC8NJ-Z9qhR9uJGl2AU7w-OGlyKQzN7Xa"/>
-  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jingyaogong/minimind&type=date&legend=top-left&sealed_token=DK6jy_uvw2AHIK0S4VZLf6snWIQ06jGzz3QiwVmXBGDvickcQgJGSdazdGxjRQZuj8Hr3GfS_REB9ohoK8NWVsmukeOQiT4soChw3_19yyPVwvWzBp66yMYWlvOYy9sv60cMSntByiUTcyp4MrRiMm1JD1MSC8NJ-Z9qhR9uJGl2AU7w-OGlyKQzN7Xa"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Vatthanachai/minimind-ai&type=Date&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Vatthanachai/minimind-ai&type=Date"/>
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Vatthanachai/minimind-ai&type=Date"/>
 </picture>
 
 ## 🎉 ผลงานที่เกี่ยวข้องกับ MiniMind

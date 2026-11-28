@@ -6,11 +6,11 @@
 
 <div align="center">
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=jingyaogong/minimind)
-[![GitHub Repo stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)](https://github.com/jingyaogong/minimind/stargazers)
-[![GitHub Code License](https://img.shields.io/github/license/jingyaogong/minimind)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/jingyaogong/minimind)](https://github.com/jingyaogong/minimind/commits/master)
-[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/jingyaogong/minimind/pulls)
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=Vatthanachai/minimind-ai)
+[![GitHub Repo stars](https://img.shields.io/github/stars/Vatthanachai/minimind-ai?style=social)](https://github.com/Vatthanachai/minimind-ai/stargazers)
+[![GitHub Code License](https://img.shields.io/github/license/Vatthanachai/minimind-ai)](LICENSE)
+[![GitHub last commit](https://img.shields.io/github/last-commit/Vatthanachai/minimind-ai)](https://github.com/Vatthanachai/minimind-ai/commits/main)
+[![GitHub pull request](https://img.shields.io/badge/PRs-welcome-blue)](https://github.com/Vatthanachai/minimind-ai/pulls)
 [![Collection](https://img.shields.io/badge/🤗-MiniMind%20%20Collection-blue)](https://huggingface.co/collections/jingyaogong/minimind-66caf8d999f5c7fa64f399e5)
 
 </div>
@@ -183,7 +183,7 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 <summary> <b>2025-04-26</b> </summary>
 
 - 重要更新
-- 如有兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/jingyaogong/minimind/tree/7da201a944a90ed49daef8a0265c959288dff83a)。
+- 如有兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/Vatthanachai/minimind-ai/tree/7da201a944a90ed49daef8a0265c959288dff83a)。
 - MiniMind模型参数完全改名，对齐Transformers库模型（统一命名）。
 - generate方式重构，继承自GenerationMixin类。
 - 🔥支持llama.cpp、vllm、ollama等热门三方生态。
@@ -206,7 +206,7 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 **2025-02-09**
 - 迎来发布以来重大更新，Release minimind2 Series。
 - 代码几乎全部重构，使用更简洁明了的统一结构。
-  如有旧代码的兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/jingyaogong/minimind/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb)。
+  如有旧代码的兼容性需要，可访问[🔗旧仓库内容🔗](https://github.com/Vatthanachai/minimind-ai/tree/6e9cd28ef9b34a0a10afbdf6f59e65cb6e628efb)。
 - 免去数据预处理步骤。统一数据集格式，更换为`jsonl`格式杜绝数据集下载混乱的问题。
 - minimind2系列效果相比MiniMind-V1显著提升。
 - 小问题：{kv-cache写法更标准、MoE的负载均衡loss被考虑等等}
@@ -261,8 +261,8 @@ minimind2系列旧模型均经过权重映射+（微调训练）QKVO线性层校
 
 ```bash
 # 克隆仓库、安装依赖
-git clone --depth 1 https://github.com/jingyaogong/minimind
-cd minimind && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple
+git clone --depth 1 https://github.com/Vatthanachai/minimind-ai
+cd minimind-ai && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple
 ```
 
 ## Ⅰ 🚀 模型推理
@@ -1933,10 +1933,10 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
 > 文档篇幅较长，难免存在疏漏之处，欢迎通过 Issues 交流反馈，或提交 PR 一起改进项目<br/>
 > 您的支持与建议，都是这个项目持续迭代的重要动力！
 
-## 🤝[贡献者](https://github.com/jingyaogong/minimind/graphs/contributors)
+## 🤝[贡献者](https://github.com/Vatthanachai/minimind-ai/graphs/contributors)
 
-<a href="https://github.com/jingyaogong/minimind/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=jingyaogong/minimind" />
+<a href="https://github.com/Vatthanachai/minimind-ai/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Vatthanachai/minimind-ai" />
 </a>
 
 ## 😊鸣谢
@@ -1975,15 +1975,15 @@ python llmexport.py --path /path/to/模型路径/ --export mnn --hqq --dst_path 
 ## 🫶支持者
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=jingyaogong&repo=minimind&theme=dark"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=jingyaogong&repo=minimind"/>
-  <img alt="Fork poster" src="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=jingyaogong&repo=minimind&theme=dark"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=Vatthanachai&repo=minimind-ai&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=Vatthanachai&repo=minimind-ai"/>
+  <img alt="Fork poster" src="https://bytecrank.com/nastyox/reporoster/php/forkersSVG.php?user=Vatthanachai&repo=minimind-ai&theme=dark"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jingyaogong/minimind&type=date&theme=dark&legend=top-left&sealed_token=DK6jy_uvw2AHIK0S4VZLf6snWIQ06jGzz3QiwVmXBGDvickcQgJGSdazdGxjRQZuj8Hr3GfS_REB9ohoK8NWVsmukeOQiT4soChw3_19yyPVwvWzBp66yMYWlvOYy9sv60cMSntByiUTcyp4MrRiMm1JD1MSC8NJ-Z9qhR9uJGl2AU7w-OGlyKQzN7Xa"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jingyaogong/minimind&type=date&legend=top-left&sealed_token=DK6jy_uvw2AHIK0S4VZLf6snWIQ06jGzz3QiwVmXBGDvickcQgJGSdazdGxjRQZuj8Hr3GfS_REB9ohoK8NWVsmukeOQiT4soChw3_19yyPVwvWzBp66yMYWlvOYy9sv60cMSntByiUTcyp4MrRiMm1JD1MSC8NJ-Z9qhR9uJGl2AU7w-OGlyKQzN7Xa"/>
-  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jingyaogong/minimind&type=date&legend=top-left&sealed_token=DK6jy_uvw2AHIK0S4VZLf6snWIQ06jGzz3QiwVmXBGDvickcQgJGSdazdGxjRQZuj8Hr3GfS_REB9ohoK8NWVsmukeOQiT4soChw3_19yyPVwvWzBp66yMYWlvOYy9sv60cMSntByiUTcyp4MrRiMm1JD1MSC8NJ-Z9qhR9uJGl2AU7w-OGlyKQzN7Xa"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Vatthanachai/minimind-ai&type=Date&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Vatthanachai/minimind-ai&type=Date"/>
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Vatthanachai/minimind-ai&type=Date"/>
 </picture>
 
 ## 🎉 MiniMind 相关成果
