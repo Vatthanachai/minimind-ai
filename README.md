@@ -27,7 +27,7 @@
 
 <div align="center">
 
-中文 | [English](./README_en.md)
+中文 | [English](./README_en.md) | [ภาษาไทย](./README_th.md)
 
 </div>
 
